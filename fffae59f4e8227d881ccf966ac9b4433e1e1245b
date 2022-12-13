@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c503d930_d6f7a700",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 52005
+      },
+      "writtenOn": "2022-12-13T21:22:22Z",
+      "side": 1,
+      "message": "sounds good, I\u0027ll look for Christopher\u0027s input.",
+      "parentUuid": "f4e4346f_a3b8f72b",
+      "revId": "fffae59f4e8227d881ccf966ac9b4433e1e1245b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "09571d01_0a71cc42",
         "filename": "OWNERS",
         "patchSetId": 1
@@ -48,6 +66,30 @@
       "writtenOn": "2022-12-13T19:58:44Z",
       "side": 1,
       "message": "This could maybe be /src/devices/pci/OWNERS to be more specific.",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 27
+      },
+      "revId": "fffae59f4e8227d881ccf966ac9b4433e1e1245b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c42ee26_d4170290",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 52005
+      },
+      "writtenOn": "2022-12-13T21:22:22Z",
+      "side": 1,
+      "message": "src/devices/OWNERS was added because of the dependency coming from src/devices/bin/driver_tools.\n\nLooks like src/devices/pci/OWNERS is not found by the tool because the build target (src/devices/pci/bin:bootfs) that depends on pciids is not depended on by anything in the kitchen sync build graph -- the dependency stops in src/devices/pci/BUILD.gn.\n\nShould src/devices/pci/bin:bootfs be depended on? If not, I can add  src/devices/pci/OWNERS manually to pciids\u0027 owners override.",
+      "parentUuid": "09571d01_0a71cc42",
       "range": {
         "startLine": 5,
         "startChar": 0,
